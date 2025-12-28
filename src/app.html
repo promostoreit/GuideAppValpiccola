@@ -1,0 +1,20 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="valpiccola">
+	<head>
+		<meta charset="utf-8" />
+		<link rel="icon" href="%sveltekit.assets%/favicon.png" />
+    	<meta name="viewport" content="width=device-width" />
+		<script>
+		let email = 'info@valpiccola.com';
+		let args = [
+			`%c Do you have any feedback for us? ${email}`,
+			'background: #127D40; color: #012C3D; padding: 15px; font-size: 1.2em; font-weight: bold;'
+		];
+		window.console.log.apply( console, args );
+		</script>
+		%sveltekit.head%
+	</head>
+  <body class="bg-white">
+		<div>%sveltekit.body%</div>
+	</body>
+</html>
